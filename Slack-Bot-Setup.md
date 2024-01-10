@@ -82,4 +82,5 @@ Allow only the "connections:write" scope and click on "Generate".
 ![Screenshot from 2023-12-31 19-14-30](https://github.com/mdgspace/Echo/assets/92792271/3d6fb35f-a5de-4115-9da4-d425359dc932)
 
 7. Copy the “Bot User OAuth Token” generated. This will be the environment variable "SLACK_AUTH_TOKEN"
-8. All set! You can now start integrating the chat frontend with your web app and get people talking!
+8. Put the respective channel IDs in the `.env` file. For how to find the Channel IDs, you can see [here](https://stackoverflow.com/questions/40940327/what-is-the-simplest-way-to-find-a-slack-team-id-and-a-channel-id).
+9. All set! You can now start integrating the chat frontend with your web app and get people talking!
