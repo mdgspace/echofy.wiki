@@ -31,10 +31,6 @@ Allow only the "connections:write" scope and click on "Generate".
           callback_id: delete_message
           description: Delete this message
       slash_commands:
-        - command: /addchanneltoken
-          description: add a new channel id
-          usage_hint: channelName token
-          should_escape: false
         - command: /removeprofane
           description: remove a false profane word
           usage_hint: falseProfaneWord
@@ -49,10 +45,6 @@ Allow only the "connections:write" scope and click on "Generate".
         - command: /ban
           description: ban user from chat
           usage_hint: Username
-          should_escape: false
-        - command: /info
-          description: get user information
-          usage_hint: username
           should_escape: false
         - command: /unban
           description: allow a user back in the chat
