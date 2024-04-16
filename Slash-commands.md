@@ -13,7 +13,7 @@ All of these can only be run from an `admin` channel in you Slack Workspace, who
 - `/addproject` - add a new project to be displayed on the frontend
   - the category should be `Projects` or `Events` strictly
 - `/projectlist` - view all the added projects
-- `/deleteproject <project_name>` - delete a project
-`NOTE: ` configuration of projects for automatic chat needs to be done separately
+- `/deleteproject <project_name>` - delete a project <br>
+`NOTE:` configuration of projects for automatic chat needs to be done separately
 
 More commands are in the works!
